@@ -6,6 +6,86 @@ import type { GuidePage } from "./types";
  */
 export const GUIDES: GuidePage[] = [
   {
+    slug: "dubai-fit-out-permit-and-construction-milestones",
+    name: "How to plan permit submissions and construction as separate milestones",
+    title: "How to plan permit submissions and construction as separate milestones",
+    metaDescription: "Plan a Dubai fit-out permit timeline around drawing readiness, submission, clearance to start, construction, inspection and completion.",
+    publishedAt: "2026-11-30",
+    keywords: [
+      "fit out permit timeline Dubai",
+      "Dubai fit-out approval milestones",
+      "fit-out construction programme"
+    ],
+    heroImage: {
+      folder: "process",
+      base: "inspection",
+      alt: "Two people checking a commercial unit doorway during a walk-through"
+    },
+    intro: [
+      "Put approvals and construction on the same programme with separate milestones. A submission date tells you when the reviewer received the package. The date site work can start depends on the relevant clearances and site-access conditions for your building.",
+      "For projects under Dubai Development Authority, the fit-out permit and completion certificate are separate services. Ask the appointed team what applies to your unit and who can confirm that work may start."
+    ],
+    sections: [
+      {
+        heading: "Put drawing readiness before the submission date",
+        paragraphs: [
+          "Start with the property details, scope, existing drawings and the required consent for your building. Record when the team expects the package to be ready, who will submit it and who will coordinate answers to comments. A submission reference is useful evidence of progress, so record it with the drawing revision."
+        ]
+      },
+      {
+        heading: "Give construction its own release milestone",
+        paragraphs: [
+          "Say your flooring supplier has proposed a delivery on Thursday while the authority is reviewing a partition drawing. Keep Thursday provisional. Confirm which scope the team can release, what access is booked and who will tell the supplier that the date is firm.",
+          "Separate off-site preparation that the team can safely agree from work on the premises. For each activity, record what would release it and what happens if drawings change."
+        ]
+      },
+      {
+        heading: "Finish the programme at the completion checks",
+        bullets: [
+          "Record any required notice for inspections and the person responsible for booking them.",
+          "Allow a place for corrective work and a return visit if the reviewer asks for one.",
+          "Keep the approved drawings, inspection results and completion documents together for handover."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        q: "Can construction start once the fit-out drawings are submitted?",
+        a: "Ask the appointed team to confirm the permit and site-clearance requirements for your scope. A submission receipt records the application. The team should confirm the applicable release before site work starts."
+      },
+      {
+        q: "How should I show an approval date that is still uncertain?",
+        a: "Use a provisional review window and identify the decision that releases the next activity. Update the contractor and suppliers when you receive the decision or comments."
+      }
+    ],
+    relatedGuides: [
+      "fit-out-permit-timeline-dubai",
+      "completion-certificate-guide"
+    ],
+    relatedLinks: [
+      {
+        href: "/services/fit-out-permit-management",
+        label: "Fit-out permit management",
+        sub: "Set the submission and review milestones"
+      },
+      {
+        href: "https://halo.ae/services/fitout-dubai",
+        label: "Halo Interiors’ Dubai fit-out service",
+        sub: "Build the construction programme around the approved scope"
+      }
+    ],
+    sources: [
+      {
+        href: "https://dda.gov.ae/en/planning-development/construction/permits-nocs/fit-out-permit",
+        label: "Dubai Development Authority fit-out permit"
+      },
+      {
+        href: "https://dda.gov.ae/en/planning-development/construction/inspections-completions/fit-out-completion-certificate",
+        label: "Dubai Development Authority fit-out completion certificate"
+      }
+    ]
+  },
+  {
     slug: "landlord-noc-fit-out-drawings-checklist-dubai",
     name: "What a landlord NOC should cover before you submit fit-out drawings",
     title: "What a landlord NOC should cover before you submit fit-out drawings",
