@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entries.push({ url: `${base}/permits/${p.slug}`, lastModified, changeFrequency: "monthly", priority: 0.85 });
   }
   for (const g of GUIDES) {
-    entries.push({ url: `${base}/resources/${g.slug}`, lastModified: g.publishedAt ?? SITE.lastReviewedAt, changeFrequency: "monthly", priority: 0.7 });
+    entries.push({ url: `${base}/resources/${g.slug}`, lastModified: g.updatedAt ?? g.publishedAt ?? SITE.lastReviewedAt, changeFrequency: "monthly", priority: 0.7 });
   }
   return entries;
 }

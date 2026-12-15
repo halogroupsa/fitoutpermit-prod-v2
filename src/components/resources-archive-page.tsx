@@ -28,6 +28,7 @@ export function ResourcesArchivePage({ page = 1 }: { page?: number }) {
     return {
       href: `/resources/${guide.slug}`,
       title: guide.name,
+      author: guide.author,
       description: guide.metaDescription,
       keywords: guide.keywords,
       date: guide.publishedAt ?? SITE.lastReviewedAt,

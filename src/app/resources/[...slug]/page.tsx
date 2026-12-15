@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: g.title,
     description: g.metaDescription,
     keywords: g.keywords,
+    authors: [{ name: g.author }],
     alternates: { canonical: `/resources/${g.slug}` },
     openGraph: {
       title: g.title,
@@ -43,6 +44,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: `/resources/${g.slug}`,
       type: "article",
       publishedTime: g.publishedAt,
+      authors: [g.author],
+      modifiedTime: g.updatedAt ?? g.publishedAt,
       images: [{ url: image, alt: g.heroImage.alt }],
     },
   };
@@ -73,6 +76,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             description: g.metaDescription,
             path: `/resources/${g.slug}`,
             publishedAt: g.publishedAt,
+            updatedAt: g.updatedAt,
+            authorName: g.author,
             image: `${SITE.url}${guideImage(g.heroImage)}`,
           }),
           faqSchema(g.faqs),
@@ -98,7 +103,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </aside>
 
           <article className="mx-auto w-full min-w-0 max-w-[74ch] lg:max-w-none">
-            <p className="eyebrow">{g.publishedAt ? "Published" : "Reviewed"} <time dateTime={guideDate}>{reviewDate}</time></p>
+            <p className="eyebrow">{g.publishedAt ? "Published" : "Reviewed"} <time dateTime={guideDate}>{reviewDate}</time> · By {g.author}</p>
             <h1 className="mt-4 text-3xl">{g.title.split("|")[0].trim()}</h1>
             <div className="mt-6 grid gap-5">
               {g.intro.map((p, i) => (

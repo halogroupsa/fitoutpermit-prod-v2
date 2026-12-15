@@ -99,6 +99,8 @@ export type GuideSection = {
 
 export type GuidePage = {
   slug: string;
+  /** byline name shown on the guide and used as the Article schema author */
+  author: string;
   name: string;
   title: string;
   metaDescription: string;
@@ -109,6 +111,8 @@ export type GuidePage = {
   faqs: Faq[];
   relatedGuides: string[];
   publishedAt?: string;
+  /** ISO date of the last substantive content update; drives dateModified and sitemap lastmod */
+  updatedAt?: string;
   relatedLinks?: { href: string; label: string; sub?: string }[];
   sources?: { href: string; label: string }[];
 };

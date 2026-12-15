@@ -12,6 +12,7 @@ export type ArchiveCard = {
   keywords?: readonly string[];
   date: string;
   dateLabel?: string;
+  author?: string;
   image: { src: string; srcSet?: string; alt: string };
 };
 
@@ -80,7 +81,7 @@ export function ArticleArchive({ articles, archivePage = 1 }: { articles: readon
       <div id={resultsId}>
         {visible.length ? (
           <div className={styles.grid} data-single={matches.length === 1 ? "true" : undefined}>
-            {visible.map(({ href, title, description, date, dateLabel, image }, index) => (
+            {visible.map(({ href, title, description, date, dateLabel, author, image }, index) => (
               <article key={href} className={styles.article}>
                 <Link href={href} prefetch={false} className={styles.card} aria-labelledby={`${resultsId}-${index}`}>
                   <div className={styles.media}>
@@ -98,7 +99,7 @@ export function ArticleArchive({ articles, archivePage = 1 }: { articles: readon
                     />
                   </div>
                   <div className={styles.body}>
-                    <p className={styles.date}>{dateLabel && `${dateLabel} `}<time dateTime={date}>{dateFormat.format(new Date(date))}</time></p>
+                    <p className={styles.date}>{dateLabel && `${dateLabel} `}<time dateTime={date}>{dateFormat.format(new Date(date))}</time>{author && ` · By ${author}`}</p>
                     <h2 id={`${resultsId}-${index}`}>{title}</h2>
                     <p className={styles.description}>{description}</p>
                     <span aria-hidden="true" className={styles.read}>Read guide <span>↗</span></span>

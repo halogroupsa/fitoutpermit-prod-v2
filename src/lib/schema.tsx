@@ -94,18 +94,24 @@ export function articleSchema(opts: {
   path: string;
   image?: string;
   publishedAt?: string;
+  updatedAt?: string;
+  authorName?: string;
 }) {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
+    mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE.url}${opts.path}` },
+    inLanguage: "en-AE",
     headline: opts.headline,
     description: opts.description,
     url: `${SITE.url}${opts.path}`,
     image: opts.image ?? `${SITE.url}/images/logo.png`,
-    author: { "@id": `${SITE.url}/#organization` },
+    author: opts.authorName
+      ? { "@type": "Person", name: opts.authorName, worksFor: { "@id": `${SITE.url}/#organization` } }
+      : { "@id": `${SITE.url}/#organization` },
     publisher: { "@id": `${SITE.url}/#organization` },
     ...(opts.publishedAt ? { datePublished: opts.publishedAt } : {}),
-    dateModified: opts.publishedAt ?? SITE.lastReviewedAt,
+    dateModified: opts.updatedAt ?? opts.publishedAt ?? SITE.lastReviewedAt,
   };
 }
 

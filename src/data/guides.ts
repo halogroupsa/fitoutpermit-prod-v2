@@ -6,7 +6,268 @@ import type { GuidePage } from "./types";
  */
 export const GUIDES: GuidePage[] = [
   {
+    slug: "shell-and-core-cat-a-cat-b-fit-out-dubai",
+    author: "Benny",
+    name: "Shell and core, Cat A and Cat B: what each stage means for your permit",
+    title: "Shell and Core vs Cat A vs Cat B Fit-Out | What Each Means in Dubai",
+    metaDescription: "Shell and core, Category A and Category B explained for Dubai offices: who usually builds what, what the handover leaves you, and how it shapes your fit-out drawings and approvals.",
+    publishedAt: "2026-12-15",
+    keywords: ["cat a vs cat b fit out", "shell and core office dubai", "category a fit out", "category b fit out"],
+    heroImage: { folder: "projects", base: "office", alt: "An open-plan office during fit-out with exposed ceiling services" },
+    intro: [
+      "Agents in Dubai will describe the same empty floor as \"shell and core\", \"Cat A\" or \"fitted\", and those words decide how much work lands on you. They also decide how big your drawing package is and how many reviewers will look at it.",
+      "The labels came from the UK office market and nobody regulates them here. Treat them as a starting point for a conversation with the landlord, then check the actual handover condition in writing before you price anything."
+    ],
+    sections: [
+      {
+        heading: "What each label usually means",
+        bullets: [
+          "Shell and core: the structure, the building's lifts, stairs, risers and shared toilets are finished. Inside your unit you may get bare slab, open ceilings and services stopped at the riser. You build almost everything.",
+          "Category A: a usable blank space. Typically raised floor or screed, a ceiling grid, base lighting, air conditioning distributed into the floor, and fire alarm and sprinklers laid out for an open plan.",
+          "Category B: your version of the space. Partitions, meeting rooms, a pantry, finishes, furniture, IT and branding, built around how your team works.",
+          "Fitted or second-hand fitted: a previous tenant's Cat B left in place. Useful if it suits you, a cost if it does not."
+        ]
+      },
+      {
+        heading: "Why the label changes your approval scope",
+        paragraphs: [
+          "A Cat A floor is designed for open plan. The moment you add a closed meeting room, the sprinkler heads, smoke detectors, air supply and exit routes that worked for one big room may no longer work for two smaller ones. That is why even a modest Cat B layout normally comes with fire and life safety drawings, not just a furniture plan.",
+          "Shell and core is a bigger job again. You are designing the ceiling, lighting, air conditioning distribution and electrical load from scratch, so expect full architectural and MEP sets and a utility conversation about your power requirement before you can submit."
+        ],
+        bullets: [
+          "Shell and core: full architectural, MEP and fire drawings, often a load request to the utility.",
+          "Cat A to Cat B: layout plus the MEP and fire changes your partitions cause.",
+          "Taking over a fitted space: check whether the existing layout was approved and closed out before you change it."
+        ]
+      },
+      {
+        heading: "Questions to ask before you sign the lease",
+        paragraphs: [
+          "Picture two floors in Business Bay at the same rent. One is Cat A with a sprinkler layout already approved. The other is shell and core with a rent-free period that looks generous. The second can still work out more expensive once you add the ceiling, air conditioning and an extra round of approvals to the programme."
+        ],
+        bullets: [
+          "Ask for the handover specification and the landlord's fit-out guide, not just the brochure.",
+          "Ask for the as-built drawings of the base build so your designer is not guessing.",
+          "Ask whether the previous tenant's works were closed out with a completion certificate.",
+          "Ask what the landlord expects you to reinstate when you leave, and to which condition."
+        ]
+      },
+      {
+        heading: "Who usually builds what",
+        paragraphs: [
+          "In most Dubai leases the landlord delivers shell and core or Cat A, and the tenant designs and builds Cat B under the landlord's NOC and the relevant authority's permit. Some landlords offer a fitted option or a fit-out contribution instead. Whatever the deal, write down who holds the permit, who books inspections and who keeps the approved drawings, because that is where projects stall."
+        ]
+      }
+    ],
+    faqs: [
+      { q: "Is Cat A the same as a fitted office?", a: "No. Cat A gives you a usable open space with base services. A fitted office already has someone's layout, partitions and finishes in it." },
+      { q: "Do I need a permit if I'm only doing a light Cat B fit-out?", a: "Usually yes once you add partitions, change ceilings or move services, because those changes affect fire and life safety. Ask the approving authority for your building to confirm the scope that needs a permit." },
+      { q: "Can I ask the landlord to upgrade from shell and core to Cat A?", a: "Many landlords will negotiate it, either by doing the works or by offering a contribution or longer rent-free period. Agree the specification in the lease, not by email after signing." }
+    ],
+    relatedGuides: ["office-fit-out-permit-before-signing-a-dubai-lease", "fit-out-permit-documents-checklist"],
+    relatedLinks: [
+      { href: "/permits/office-fit-out-permit", label: "Approvals for an office fit-out", sub: "See which authorities review office layouts" },
+      { href: "/services/drawing-preparation", label: "Permit drawing preparation", sub: "Architectural, MEP and fire sets for your scope" },
+      { href: "https://halo.ae/services/fitout-dubai", label: "Halo Interiors’ Dubai fit-out service", sub: "Design and build the Cat B works" }
+    ]
+  },
+  {
+    slug: "check-dewa-enrolled-fit-out-contractor-dubai",
+    author: "Benny",
+    name: "How to check whether a contractor is enrolled with DEWA for fit-out work",
+    title: "DEWA Approved Contractor List | How to Check Before Your Fit-Out",
+    metaDescription: "A practical way to check DEWA's list of enrolled electricity fit-out consultants and contractors in Dubai, what the result tells you, and what it does not.",
+    publishedAt: "2026-12-15",
+    keywords: ["dewa approved contractor", "dewa approved contractor list", "dewa approved electrical contractor", "dewa enrolled contractor"],
+    heroImage: { folder: "authorities", base: "dewa", alt: "Electrical distribution board in a commercial unit" },
+    intro: [
+      "If your fit-out changes power, lighting circuits or the distribution board, someone will need to deal with DEWA. Their portal expects that work to come from consultants and contractors who are enrolled with DEWA, so checking early saves an awkward conversation halfway through the job.",
+      "The good news is that DEWA publishes the list. It takes about two minutes to look a company up."
+    ],
+    sections: [
+      {
+        heading: "Find the list and filter it",
+        paragraphs: [
+          "DEWA's builder section has a page called Enrolled Electricity Fit-Out Consultants & Contractors. It works like a filtered directory rather than a single PDF."
+        ],
+        bullets: [
+          "Set Type of Service to Getting Electricity Fit-Out Connections. Other options cover new connections, network modifications and solar.",
+          "Choose Consultant or Contractor under Builder Category, depending on who you are checking.",
+          "Leave Builder Type open the first time, then narrow it if the list is long.",
+          "Search for the company and compare the trade licence number with the one on their quotation.",
+          "If you want a record for the file, download the results as Excel or PDF and note the date."
+        ]
+      },
+      {
+        heading: "Check the trade licence, not just the name",
+        paragraphs: [
+          "Plenty of Dubai companies share similar names, and some groups run several licences. Ask the contractor for their trade licence copy and match the number to the DEWA listing. If the quote comes from one company and the DEWA enrolment belongs to a sister company, ask which entity will actually sign and submit.",
+          "Say you are fitting out a café in Al Barsha and the main contractor tells you their electrical subcontractor \"handles DEWA\". That is fine. Just get the subcontractor's name and licence and look them up too."
+        ]
+      },
+      {
+        heading: "What being on the list does and does not tell you",
+        paragraphs: [
+          "DEWA states plainly that it only provides the list of enrolled firms and is not responsible for their advice or work. Being listed tells you the company can work through DEWA's system for that service. It does not tell you about their quality, capacity or prices."
+        ],
+        bullets: [
+          "Ask for two recent fit-out references of a similar size.",
+          "Ask who will prepare the load calculation and single line diagram.",
+          "Ask how they will coordinate DEWA inspections with your other authority inspections."
+        ]
+      },
+      {
+        heading: "If your preferred contractor is not enrolled",
+        paragraphs: [
+          "You do not always have to drop them. A common setup is for the general contractor to build the works while an enrolled electrical contractor or consultant handles the DEWA submission and sign-off. Agree that split in the contract so nobody assumes the other party is doing it."
+        ]
+      }
+    ],
+    faqs: [
+      { q: "Is the DEWA list updated?", a: "The page shows a last updated date at the bottom. Check it on the day you appoint the contractor and keep a copy of the result." },
+      { q: "Does DEWA recommend any contractor on the list?", a: "No. DEWA publishes who is enrolled and leaves the choice and the vetting to you." },
+      { q: "Do I need DEWA involved if I'm only moving a few sockets?", a: "It depends on whether the change affects the load, the board or the approved electrical layout. Ask your consultant to confirm before work starts." }
+    ],
+    relatedGuides: ["fit-out-permit-documents-checklist", "fit-out-permit-process-dubai"],
+    relatedLinks: [
+      { href: "/approvals/dewa-approval-noc", label: "DEWA load approvals and NOCs", sub: "How the DEWA step fits your permit" },
+      { href: "/services/fit-out-permit-management", label: "Approval coordination across authorities", sub: "One team to line up DEWA, Civil Defence and the building authority" }
+    ],
+    sources: [
+      { href: "https://dewa.gov.ae/en/builder/useful-tools/contractors-list", label: "DEWA enrolled electricity fit-out consultants and contractors" },
+      { href: "https://dewa.gov.ae/en/about-us/service-guide/general-information/enrollment-of-consultants-contractors", label: "DEWA enrolment of consultants and contractors" }
+    ]
+  },
+  {
+    slug: "dubai-building-permit-portals-explained",
+    author: "Benny",
+    name: "Dubai BPS, the single window and Building in Dubai: which portal is which?",
+    title: "Dubai Building Permit System Explained | BPS, Single Window & Portals",
+    metaDescription: "Dubai BPS, the unified single window and the Building in Dubai platform explained in plain English, and what each means for a tenant or owner planning a fit-out.",
+    publishedAt: "2026-12-15",
+    keywords: ["dubai building permit system", "dubai bps", "building in dubai platform", "dubai building permit portal"],
+    heroImage: { folder: "process", base: "drawings-desk", alt: "Fit-out plans laid out on a review desk" },
+    intro: [
+      "Ask three people how permits are filed in Dubai and you may hear three names: BPS, the single window and Building in Dubai. They are related but not the same thing, and the overlap confuses tenants who just want to know when work can start.",
+      "Here is what each one is, based on Dubai Municipality and Dubai Media Office announcements, and what it means for you if you are fitting out a unit rather than building a tower."
+    ],
+    sections: [
+      {
+        heading: "Dubai BPS",
+        paragraphs: [
+          "Dubai BPS is Dubai Municipality's building permits app and online service. It was redesigned in August 2024. Owners, consultants and contractors use it to track licence transactions, read engineers' comments, pay fees through Dubai Pay and book appointments. It also has a directory where owners can look up registered consultants and contractors and see their current workload."
+        ]
+      },
+      {
+        heading: "The unified single window",
+        paragraphs: [
+          "In June 2022 Dubai announced a single electronic window for building permits, so consultancy offices and contractors no longer needed a separate account with every licensing body. It brought together Dubai Municipality, Dubai Development Authority, Trakhees and the Dubai Integrated Economic Zones Authority, with links to Civil Defence, RTA, DEWA and the telecom providers. Users sign in with one digital identity."
+        ]
+      },
+      {
+        heading: "Building in Dubai",
+        paragraphs: [
+          "Building in Dubai was launched by Dubai Municipality in October 2023 as a wider platform for the whole life of a building, from buying land and design through permits, completion, alterations and demolition. It is being built in stages. Early features included automated checking of building designs, a consultant directory, contract templates and ratings for consultants and contractors.",
+          "In August 2026 the Municipality announced an AI system that checks and issues building permits for private villas, rolling out in phases with engineering consultancies and linked to Building in Dubai. That announcement covers villa building permits. It is a useful sign of direction, but do not assume it applies to your office or shop fit-out yet."
+        ]
+      },
+      {
+        heading: "What this means if you are fitting out a unit",
+        paragraphs: [
+          "For most fit-outs the tenant or owner never logs in. A consultant or contractor registered with the relevant authority prepares the drawings and submits them under their account. Your job is to make sure the right authority is involved and that you get the submission reference and comments.",
+          "The portal also depends on where your unit is. Mainland Dubai Municipality jobs go one way. Free zones and master developers such as DMCC, DIFC and JAFZA can have their own routes and their own NOC steps. If you are not sure which applies, start with the authority question before anyone draws a line."
+        ],
+        bullets: [
+          "Ask your consultant which system the application will go through and in whose account.",
+          "Ask for the application number on the day it is submitted.",
+          "Ask to be copied on comments so you can see the real status, not just \"in progress\".",
+          "Keep the approved drawings and receipts together for the completion stage."
+        ]
+      }
+    ],
+    faqs: [
+      { q: "Can I submit a fit-out permit myself on Dubai BPS?", a: "In practice, applications are filed by registered consultants and contractors. Owners can use the app to look things up and follow transactions, but the drawings are submitted by a qualified firm." },
+      { q: "Does the single window cover free zones?", a: "The 2022 announcement included Dubai Development Authority, Trakhees and the Dubai Integrated Economic Zones Authority alongside Dubai Municipality. Some free zones and developers keep their own processes, so confirm the route for your building." },
+      { q: "Will the AI villa permit system speed up my shop fit-out?", a: "Not directly. It was announced for private villa building permits. Fit-out timelines still depend on the authority, your consents and the quality of the drawings." }
+    ],
+    relatedGuides: ["dm-vs-dda-vs-trakhees", "fit-out-permit-process-dubai"],
+    relatedLinks: [
+      { href: "/approvals/dubai-municipality-approval", label: "Dubai Municipality fit-out approvals", sub: "Documents and steps for mainland units" },
+      { href: "/tools/approval-finder", label: "Approval Finder", sub: "Work out which authority covers your unit" }
+    ],
+    sources: [
+      { href: "https://www.dm.gov.ae/dubai-launches-single-window-for-building-permits/", label: "Dubai Municipality: single window for building permits (June 2022)" },
+      { href: "https://www.mediaoffice.ae/en/news/2023/October/18-10/Dubai-Municipality-launches-Building-in-Dubai-platform", label: "Dubai Media Office: Building in Dubai platform (October 2023)" },
+      { href: "https://www.mediaoffice.ae/en/news/2024/august/13-08/dubai-bps", label: "Dubai Media Office: redesigned Dubai BPS app (August 2024)" },
+      { href: "https://cd1.mediaoffice.ae/en/news/2026/august/09-08/dubai-redefines-the-future-of-building-permits-with-an-ai-system-that-issues-licences-automatically", label: "Dubai Media Office: AI system for villa building permits (August 2026)" }
+    ]
+  },
+  {
+    slug: "trade-licence-or-fit-out-permit-first-dubai",
+    author: "Benny",
+    name: "Trade licence or fit-out permit first? Getting the order right",
+    title: "Trade Licence or Fit-Out Permit First? | Opening a Shop or Café in Dubai",
+    metaDescription: "The order that usually works for a new Dubai shop, café or office: initial approval, lease, fit-out approvals and licence issue, with the points where one step waits on another.",
+    publishedAt: "2026-12-15",
+    keywords: ["trade licence before fit out dubai", "initial approval dubai fit out", "open a shop in dubai steps", "fit out and trade licence order"],
+    heroImage: { folder: "projects", base: "retail", alt: "A retail unit being prepared for opening" },
+    intro: [
+      "New business owners often ask which comes first, the trade licence or the fit-out. The honest answer is that they run side by side, and each one waits on the other at a few points. Getting those points in the right order is what keeps rent-free months from disappearing.",
+      "This guide covers mainland Dubai in general terms. Your activity, landlord and authority can add steps, so check the details with your licensing and approvals teams before you commit to dates."
+    ],
+    sections: [
+      {
+        heading: "The order that usually works",
+        bullets: [
+          "Get initial approval for your activity and reserve a trade name with Dubai's Department of Economy and Tourism.",
+          "Find a unit that suits the activity and confirm with the landlord that the use is allowed in that building.",
+          "Sign the lease. To issue the licence you normally need a lease contract and the company documents.",
+          "Start fit-out consents and drawings: landlord NOC, then the building authority and Civil Defence where fire safety is affected.",
+          "Add activity approvals, such as food safety for a café or health authority approvals for a clinic, where your activity needs them.",
+          "Build, pass inspections and close the permit, then line up the licence issue or any final inspection the licence depends on."
+        ]
+      },
+      {
+        heading: "Where people lose time",
+        paragraphs: [
+          "The most common mistake is signing for a unit before checking the activity fits it. A café needs a unit where cooking or food preparation is allowed and where the extract and drainage can work. A clinic needs a layout the health authority will accept. Finding that out after the lease is signed is expensive.",
+          "The second is treating the fit-out as a pure construction job. Take a small café in JLT. The owner books a contractor for January, but the kitchen layout has not been reviewed for food safety and the landlord has not seen the extract route. The contractor can start strip-out planning, but the real build waits until those reviews are back."
+        ]
+      },
+      {
+        heading: "What you can do in parallel",
+        bullets: [
+          "Company paperwork and visas can move while the drawings are being prepared.",
+          "Your designer can draw the layout as soon as you have the unit's as-built drawings and the landlord's fit-out guide.",
+          "Long-lead items such as kitchen equipment and signage can be specified early, as long as you only confirm orders once the layout is approved.",
+          "Signage usually has its own approval, so start it before the shopfront is finished."
+        ]
+      },
+      {
+        heading: "A simple test before you sign",
+        paragraphs: [
+          "Before signing, write down three things: the activity on your initial approval, the use the landlord allows, and the authority that approves fit-outs in that building. If any of the three are unclear, sort that out first. It is much easier to ask the landlord for a clause or a longer fit-out period before signature than after."
+        ]
+      }
+    ],
+    faqs: [
+      { q: "Can I start the fit-out before my trade licence is issued?", a: "Often the fit-out approvals and works happen before the licence is finally issued, because the licence may depend on the premises being ready. Confirm with the licensing authority and your landlord what is allowed for your activity." },
+      { q: "Do I need Ejari before applying for a fit-out permit?", a: "Requirements vary by authority and building. Most applications need proof that you have the right to the unit and the landlord's consent. Ask your approvals team what the reviewer wants for your case." },
+      { q: "Is the order different in a free zone?", a: "Yes. Free zones license the business and often approve the fit-out themselves, with their own sequence. Check the free zone's guidance for your unit." }
+    ],
+    relatedGuides: ["office-fit-out-permit-before-signing-a-dubai-lease", "landlord-noc-vs-authority-approval"],
+    relatedLinks: [
+      { href: "/permits/retail-shop-approval", label: "Retail shop fit-out approvals", sub: "Mall and high-street requirements" },
+      { href: "/permits/cafe-fit-out-approval", label: "Café fit-out approvals", sub: "Kitchen layout, food safety and fire" },
+      { href: "/services/signage-permits", label: "Signage approvals", sub: "Plan the shopfront sign early" }
+    ],
+    sources: [
+      { href: "https://dubaidet.gov.ae/en/licences-and-permits/business-licensing", label: "Dubai Department of Economy and Tourism: business licensing" }
+    ]
+  },
+  {
     slug: "dubai-fit-out-permit-and-construction-milestones",
+    author: "Benny",
     name: "How to plan permit submissions and construction as separate milestones",
     title: "How to plan permit submissions and construction as separate milestones",
     metaDescription: "Plan a Dubai fit-out permit timeline around drawing readiness, submission, clearance to start, construction, inspection and completion.",
@@ -87,6 +348,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "landlord-noc-fit-out-drawings-checklist-dubai",
+    author: "Benny",
     name: "What a landlord NOC should cover before you submit fit-out drawings",
     title: "What a landlord NOC should cover before you submit fit-out drawings",
     metaDescription: "Check whether a landlord NOC identifies the right Dubai unit, tenant, scope and drawing revision before you submit fit-out plans for review.",
@@ -134,6 +396,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "request-a-revision-to-approved-fit-out-drawings-dubai",
+    author: "Benny",
     name: "How to request a revision to approved fit-out drawings in Dubai",
     title: "How to request a revision to approved fit-out drawings in Dubai",
     metaDescription: "A fit-out layout has changed after approval. Prepare the stamped set, proposed revisions and change log before asking which review route applies in Dubai.",
@@ -177,6 +440,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "villa-renovation-approval-checklist-dubai",
+    author: "Benny",
     name: "Which villa renovation changes should you discuss with the approving authority?",
     title: "Which villa renovation changes should you discuss with the approving authority?",
     metaDescription: "Check which changes to a Dubai villa to raise with community management and the relevant authority, and what to send for an initial review.",
@@ -252,6 +516,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "office-fit-out-permit-before-signing-a-dubai-lease",
+    author: "Benny",
     name: "What to prepare for an office fit-out permit before signing a Dubai lease",
     title: "What to prepare for an office fit-out permit before signing a Dubai lease",
     metaDescription: "Ask for the right office fit-out permit documents before signing a Dubai lease. Check the landlord’s consent, approved drawings, access and who files the application.",
@@ -341,6 +606,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "fit-out-permit-process-dubai",
+    author: "Benny",
     name: "The Complete Dubai Fit-Out Permit Process",
     title: "Fit-Out Permit Process in Dubai (2026) | Step-by-Step Guide",
     metaDescription:
@@ -425,6 +691,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "fit-out-permit-cost-dubai",
+    author: "Benny",
     name: "Fit-Out Permit Costs in Dubai",
     title: "Fit-Out Permit Cost Dubai (2026) | Fees Breakdown by Authority",
     metaDescription:
@@ -495,6 +762,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "fit-out-permit-documents-checklist",
+    author: "Benny",
     name: "Fit-Out Permit Documents Checklist",
     title: "Fit-Out Permit Documents Dubai | The Complete 2026 Checklist",
     metaDescription:
@@ -583,6 +851,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "dm-vs-dda-vs-trakhees",
+    author: "Benny",
     name: "DM vs DDA vs Trakhees — Which Authority Governs Your Unit?",
     title: "DM vs DDA vs Trakhees | Which Dubai Authority Approves Your Fit-Out?",
     metaDescription:
@@ -662,6 +931,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "fit-out-permit-timeline-dubai",
+    author: "Benny",
     name: "Fit-Out Permit Timelines in Dubai",
     title: "How Long Does a Fit-Out Permit Take in Dubai? | 2026 Timelines",
     metaDescription:
@@ -735,6 +1005,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "common-rejection-reasons",
+    author: "Benny",
     name: "Why Fit-Out Permits Get Rejected in Dubai",
     title: "Fit-Out Permit Rejected? | Top Rejection Reasons in Dubai & Fixes",
     metaDescription:
@@ -818,6 +1089,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "completion-certificate-guide",
+    author: "Benny",
     name: "Completion Certificates After Fit-Out",
     title: "Completion Certificate After Fit-Out Dubai | Why It Matters & How",
     metaDescription:
@@ -885,6 +1157,7 @@ export const GUIDES: GuidePage[] = [
   },
   {
     slug: "landlord-noc-vs-authority-approval",
+    author: "Benny",
     name: "Landlord NOC vs Authority Approval",
     title: "Landlord NOC vs Authority Approval Dubai | What's the Difference?",
     metaDescription:
